@@ -27,6 +27,7 @@
 **JSON Config File**
 
 ```json
+{
 "desktop_cleaning": {
     "enabled": true,
     "frequency": "on_demand",
